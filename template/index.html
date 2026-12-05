@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قالب متجر إلكتروني مجاني بتصميم عربي | حرفة HIRFA</title>
+<meta name="description" content="حمّل قالب متجر إلكتروني عربي جاهز (HTML/CSS) بتصميم احترافي: صفحة رئيسية وصفحة منتج، متجاوب وسهل التعديل. من استوديو حرفة HIRFA.">
+<link rel="canonical" href="https://hirfastudio.github.io/template/">
+<meta property="og:title" content="قالب متجر إلكتروني عربي جاهز | حرفة HIRFA">
+<meta property="og:description" content="قالب متجر عربي بتصميم احترافي، حمّله وعدّل عليه بنفسك.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hirfastudio.github.io/template/img/index-full.webp">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230d0b1e'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='%23FFC928' font-family='Arial' font-weight='bold'>ح</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-06HDM2NV80"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-06HDM2NV80');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"قالب حرفة للمتاجر الإلكترونية","inLanguage":"ar","creator":{"@type":"Organization","name":"حرفة | HIRFA","url":"https://hirfastudio.github.io/"},"url":"https://hirfastudio.github.io/template/"}</script>
+<style>
+:root{--navy:#0d0b1e;--navy2:#161232;--navy3:#1e1845;--yellow:#FFC928;--text:#f4f2ff;--muted:#b6b1d6;--card:#171331}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Cairo',system-ui,sans-serif;background:var(--navy);color:var(--text);line-height:1.8;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:50;background:rgba(13,11,30,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,201,40,.15)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-size:26px;font-weight:900;color:var(--yellow)}
+nav a.back{color:var(--muted);font-size:15px}nav a.back:hover{color:var(--yellow)}
+.btn{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;padding:14px 30px;border-radius:12px;font-size:17px;box-shadow:0 8px 24px rgba(255,201,40,.25);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--text);border:1.5px solid rgba(255,255,255,.25);box-shadow:none}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+header.hero{padding:70px 0 50px;background:radial-gradient(900px 400px at 80% -10%,rgba(255,201,40,.14),transparent),var(--navy)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+.kicker{display:inline-block;color:var(--yellow);border:1px solid rgba(255,201,40,.4);padding:4px 14px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:16px}
+h1{font-size:clamp(30px,5vw,48px);font-weight:900;line-height:1.35;margin-bottom:14px}h1 em{font-style:normal;color:var(--yellow)}
+.lead{color:var(--muted);font-size:18px;margin-bottom:26px}
+.shot{border:1px solid rgba(255,201,40,.2);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.4);background:var(--navy2)}
+section{padding:60px 0}h2{font-size:clamp(24px,3.4vw,34px);font-weight:900;margin-bottom:8px}h2 em{font-style:normal;color:var(--yellow)}
+.sub{color:var(--muted);margin-bottom:30px}
+.gal{display:grid;grid-template-columns:1fr 1fr 220px;gap:18px;align-items:start}
+@media(max-width:860px){.gal{grid-template-columns:1fr}.gal .shot.m{max-width:260px}}
+.cap{color:var(--muted);font-size:14px;margin-top:8px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.feat div{background:var(--card);border:1px solid rgba(255,201,40,.15);border-radius:14px;padding:18px}
+.feat b{color:var(--yellow);display:block;margin-bottom:4px}
+.feat span{color:var(--muted);font-size:15px}
+ol.steps{list-style:none;counter-reset:s;display:grid;gap:12px;max-width:640px}
+ol.steps li{counter-increment:s;background:var(--card);border-radius:12px;padding:14px 18px 14px 18px;border:1px solid rgba(255,255,255,.08)}
+ol.steps li:before{content:counter(s);display:inline-block;width:28px;height:28px;line-height:28px;text-align:center;border-radius:50%;background:var(--yellow);color:var(--navy);font-weight:800;margin-inline-end:10px}
+.get{background:linear-gradient(160deg,var(--navy3),var(--navy2));border:1px solid rgba(255,201,40,.25);border-radius:22px;padding:36px;text-align:center}
+.get p{color:var(--muted);margin:8px 0 22px}.get .btns{justify-content:center}
+footer{padding:30px 0;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid rgba(255,255,255,.08)}
+.wa-float{position:fixed;bottom:18px;left:18px;background:#25D366;color:#fff;font-weight:800;padding:10px 18px;border-radius:999px;z-index:60}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="../">حرفة</a><a class="back" href="../#services">← خدماتنا</a></div></nav>
+<header class="hero"><div class="wrap">
+ <div>
+  <span class="kicker">قالب مجاني من استوديو حرفة</span>
+  <h1>قالب متجر إلكتروني <em>عربي</em> جاهز لمتجرك</h1>
+  <p class="lead">تصميم احترافي بهوية داكنة وذهبية: صفحة رئيسية وصفحة منتج، يشتغل على الجوال والكمبيوتر، وتعدّل ألوانه ونصوصه بسهولة.</p>
+  <div class="btns">
+   <a class="btn" href="hirfa-template.zip" download>تحميل القالب</a>
+   <a class="btn ghost" href="demo/index.html">شاهد التجربة الحية</a>
+  </div>
+ </div>
+ <a class="shot" href="demo/index.html"><img src="img/index-full.webp" alt="معاينة الصفحة الرئيسية لقالب حرفة للمتاجر الإلكترونية" width="1100" height="1546" fetchpriority="high"></a>
+</div></header>
+
+<section><div class="wrap">
+ <h2>شوف <em>القالب</em></h2><p class="sub">اضغط على أي صورة وتصفّح النسخة الحية.</p>
+ <div class="gal">
+  <div><a class="shot" style="display:block" href="demo/index.html"><img src="img/index-full.webp" alt="الصفحة الرئيسية للقالب" loading="lazy"></a><p class="cap">الصفحة الرئيسية: تصنيفات، الأكثر طلبًا، عروض</p></div>
+  <div><a class="shot" style="display:block" href="demo/product.html"><img src="img/product-full.webp" alt="صفحة المنتج في القالب" loading="lazy"></a><p class="cap">صفحة المنتج: صور، ألوان، مقاسات، أضف للسلة</p></div>
+  <div><div class="shot m"><img src="img/mobile.webp" alt="القالب على الجوال" loading="lazy"></div><p class="cap">متجاوب مع الجوال</p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>وش <em>يشمل</em> القالب</h2><p class="sub">كل شي بسيط وواضح، بدون برامج معقدة.</p>
+ <div class="feat">
+  <div><b>صفحتين جاهزتين</b><span>رئيسية + منتج، جاهزة للتعديل</span></div>
+  <div><b>عربي من اليمين لليسار</b><span>خط واضح وتنسيق صحيح</span></div>
+  <div><b>ألوان سهلة التغيير</b><span>لونين فقط في أول ملف الأنماط</span></div>
+  <div><b>خفيف وسريع</b><span>HTML و CSS فقط، بدون مكتبات</span></div>
+ </div>
+ <p class="cap" style="margin-top:14px">ملاحظة: هذا تصميم HTML/CSS للواجهة، وليس ثيم جاهز للرفع على سلة. السلة والبحث أزرار شكلية بدون نظام دفع.</p>
+</div></section>
+
+<section><div class="wrap">
+ <h2>كيف <em>تستخدمه</em></h2><p class="sub">ثلاث خطوات.</p>
+ <ol class="steps">
+  <li>حمّل ملف القالب وفك الضغط.</li>
+  <li>افتح index.html وعدّل اسم المتجر والنصوص واستبدل "السعر هنا" بمنتجاتك.</li>
+  <li>غيّر الألوان من أول ملف assets/style.css، وارفع الملفات على استضافتك.</li>
+ </ol>
+</div></section>
+
+<section><div class="wrap"><div class="get">
+ <h2>جاهز؟ <em>حمّل القالب</em></h2>
+ <p>مجاني. وإذا تبغى نصمم لك متجرك كامل بهويتك، كلمنا.</p>
+ <div class="btns">
+  <a class="btn" href="hirfa-template.zip" download>تحميل القالب (ZIP)</a>
+  <a class="btn ghost" href="https://wa.me/966531156673" target="_blank" rel="noopener">اطلب تصميم متجرك على واتساب</a>
+  <a class="btn ghost" href="../#services">كل خدماتنا</a>
+ </div>
+</div></div></section>
+<footer><div class="wrap">© حرفة | HIRFA — <a href="../" style="color:var(--yellow)">hirfastudio.github.io</a></div></footer>
+<a class="wa-float" href="https://wa.me/966531156673" target="_blank" rel="noopener">💬 واتساب</a>
+</body></html>
