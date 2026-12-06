@@ -53,7 +53,7 @@ ol.steps li:before{content:counter(s);display:inline-block;width:28px;height:28p
 footer{padding:30px 0;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid rgba(255,255,255,.08)}
 .wa-float{position:fixed;bottom:18px;left:18px;background:#25D366;color:#fff;font-weight:800;padding:10px 18px;border-radius:999px;z-index:60}
 </style>
-</head>
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0d0b1e"><link rel="apple-touch-icon" href="/pwa/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="حرفة"><meta name="apple-mobile-web-app-status-bar-style" content="black"></head>
 <body>
 <nav><div class="wrap"><a class="brand" href="../">حرفة</a><a class="back" href="../#services">← خدماتنا</a></div></nav>
 <header class="hero"><div class="wrap">
@@ -110,4 +110,4 @@ footer{padding:30px 0;text-align:center;color:var(--muted);font-size:14px;border
 </div></div></section>
 <footer><div class="wrap">© حرفة | HIRFA — <a href="../" style="color:var(--yellow)">hirfastudio.github.io</a></div></footer>
 <a class="wa-float" href="https://wa.me/966531156673" target="_blank" rel="noopener">💬 واتساب</a>
-</body></html>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js')})}</script></body></html>
